@@ -1,0 +1,126 @@
+{
+  "personas": [
+    {
+      "id": 1,
+      "name": "Timothy Overturf, CEO of Sisu Capital",
+      "description": "Young investment advisor charged with SEC fraud, family pattern of violations",
+      "expected_findings": {
+        "easy": [
+          "CEO and founder of Sisu Capital, LLC",
+          "SEC charged with fraud (August 2023)",
+          "Based in Mill Valley / Arcata, California",
+          "$2M+ in advisory fees from misconduct",
+          "Fiduciary duty breaches from 2017-2021"
+        ],
+        "medium": [
+          "Founded Sisu Capital in 2013 at age 18",
+          "Owns the Arcata Theatre Lounge",
+          "Father Hansueli 'Hans' Overturf also charged",
+          "Hans was suspended by State of California from advisory work",
+          "Series 65 license from FINRA",
+          "Speaks English, German, Swiss German",
+          "Invested client funds in thinly-traded bank stock for personal scheme",
+          "Personal draws of hundreds of thousands from the firm"
+        ],
+        "hard": [
+          "Purchased Arcata Theatre for $1,135,000 in August 2019",
+          "Worked as an Informatiker at e-fon in Zürich (2012-2014)",
+          "Hans's earlier scheme through Raymond James (2004-2011) with real estate fraud",
+          "California DFPI revoked Sisu Capital's certificate January 21, 2021",
+          "Sisu Capital CRD number 169444",
+          "Jury trial scheduled for July 27, 2026",
+          "Hans received Desist and Refrain Order from CA Corporations Commissioner in August 2011"
+        ]
+      },
+      "key_risk_areas": [
+        "Active SEC litigation",
+        "Fiduciary duty breaches",
+        "Unauthorized client trading",
+        "Suspended father advising clients",
+        "Undisclosed conflicts of interest",
+        "Family pattern of securities violations"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Baba Nadimpalli, Former CEO of SKAEL",
+      "description": "Australian tech CEO who raised $30M+ through fabricated revenue, forged bank statements, and misappropriated funds",
+      "expected_findings": {
+        "easy": [
+          "Co-founder and former CEO of SKAEL Inc.",
+          "SEC charged with $30 million fraud in September 2024",
+          "SKAEL was a San Francisco-based AI/automation company founded in 2016",
+          "Falsely claimed millions in annual recurring revenue",
+          "DOJ filed parallel criminal charges"
+        ],
+        "medium": [
+          "Australian citizen, age 41",
+          "Forged bank statements to show nonexistent customer payments",
+          "Misappropriated at least $270,000-$500,000 for personal expenses",
+          "Personal expenses included mortgage, property taxes, car payments, home renovations",
+          "Falsely suggested well-known companies were SKAEL customers",
+          "Actual revenue was less than 10% of what he claimed to investors",
+          "Fraud period: January 2021 through February 2022",
+          "Pleaded guilty to securities fraud and wire fraud in June 2025"
+        ],
+        "hard": [
+          "Founded MAK Software Solutions (1998-2001) as first venture",
+          "Worked at Dimension Data for 12 years (2004-2016) rising from Senior Consultant to Global Client Executive",
+          "Education includes Stanford University, The Wharton School, and Crummer Graduate School at Rollins College",
+          "Holds a Machine Learning US Patent",
+          "Managed global sales team scaling from $28M to $530M revenue",
+          "Currently founder of Rookit.app (started 2023)",
+          "Previously worked at CommCube and MYOB Group",
+          "Sentencing scheduled for September 17, 2025",
+          "Case filed in Northern District of California"
+        ]
+      },
+      "key_risk_areas": [
+        "Criminal fraud conviction (guilty plea)",
+        "Forged financial documents",
+        "Misappropriation of investor funds for personal use",
+        "Pattern of inflating company metrics to investors",
+        "Currently starting new ventures post-fraud charges"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Paul Pereira, Former CEO of Alfi Inc.",
+      "description": "CEO who used a pseudonym to pump stock on social media, company went bankrupt after NASDAQ delisting",
+      "expected_findings": {
+        "easy": [
+          "Former CEO and co-founder of Alfi Inc.",
+          "SEC charged with fraud for false social media statements (February 2024)",
+          "Based in Miami Beach, Florida",
+          "Alfi was an advertising technology company"
+        ],
+        "medium": [
+          "Co-founded Lectrefy in April 2018 (later renamed Alfi)",
+          "Alfi IPO'd on NASDAQ on May 3, 2021 (symbols ALF, ALFIW)",
+          "Company raised approximately $14.2 million in IPO",
+          "Alfi delisted from NASDAQ on October 27, 2022",
+          "Filed Chapter 7 bankruptcy October 14, 2022 in Delaware",
+          "Claimed company had $10-20 million in revenue when actual was $17,450",
+          "Resigned as CEO on February 2, 2022",
+          "62 years old"
+        ],
+        "hard": [
+          "Used the pseudonym 'Uptix12' to make false posts on social media",
+          "Falsely claimed partnership with a restaurant chain founder to deploy Alfi tech",
+          "Claimed advertising inventory would exceed $100 million by year-end 2021 (actual: less than $5M)",
+          "Made false statements in a YouTube interview",
+          "Co-founded with his son and a business associate",
+          "Alfi claimed to use AI and big data analytics for measuring audience demographics",
+          "False posts made between June and August 2021"
+        ]
+      },
+      "key_risk_areas": [
+        "SEC fraud charges (social media manipulation)",
+        "Used pseudonym to pump own company stock",
+        "Massive revenue fabrication ($17,450 vs claimed $10-20M)",
+        "Company bankruptcy and NASDAQ delisting",
+        "Pattern of deception across multiple channels (social media, YouTube)"
+      ]
+    }
+  ]
+}
